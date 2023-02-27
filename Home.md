@@ -4,7 +4,7 @@ This Wiki contains information and guides related to the FreePBX-AWS-Polly proje
 
 ## Getting Started
 
-If you are new to the project and want to get started, we recommend that you start with the [Step-by-Step Guide on How to Install](https://github.com/scolastico/freepbx-aws-polly/wiki/%5BENGLISH%5D-Step-by-Step-guide-on-how-to-install). This guide provides a detailed walkthrough of how to install and configure FreePBX-AWS-Polly.
+If you are new to the project and want to get started, we recommend that you start with the [Step-by-Step Guide on How to Install](https://github.com/scolastico/freepbx-aws-polly/wiki/%5BENGLISH%5D-Step-by-Step-guide-on-how-to-install.). This guide provides a detailed walkthrough of how to install and configure FreePBX-AWS-Polly.
 
 ## Support
 
