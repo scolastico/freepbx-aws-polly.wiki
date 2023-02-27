@@ -1,4 +1,3 @@
-# Step-by-Step Installation Account
 *"Beginner friendly"*
 
 ## Creating an AWS Account, IAM User with access to Polly, and Generating Access Keys
