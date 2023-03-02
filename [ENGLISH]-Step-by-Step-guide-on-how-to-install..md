@@ -78,3 +78,14 @@ To set up FreePBX with the Polly text-to-speech engine, follow these steps:
 5.  Click on the "Submit" button to save the configuration.
 
 That's it! You have now installed freepbx-aws-polly and set up FreePBX with the Polly text-to-speech engine. You can now use Polly to generate speech output in your FreePBX system.
+
+
+## Troubleshooting
+If something does not seem to work, check the log files:
+
+```bash
+tail -f /opt/scolastico/freepbx-aws-polly/logs/combined.log
+```
+
+If this does not help, you are always welcome to open an
+[issue](https://github.com/scolastico/freepbx-aws-polly/issues).
